@@ -1,0 +1,14 @@
+## IDF Component Manager Manifest File
+dependencies:
+  ## Required IDF version
+  idf:
+    version: '>=5.2'
+  espressif/esp-zigbee-lib:
+    version: '>=2.0.0'
+  example_common:
+    path: ${IDF_ZIGBEE_SDK}/examples/utils/example_common
+  alarm_timer:
+    path: ${IDF_ZIGBEE_SDK}/examples/utils/alarm_timer
+  jorgecis/IRremoteIDF:
+    version: "*"
+    path: ${IDF_IRREMOTE_SDK}

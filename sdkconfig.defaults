@@ -1,0 +1,21 @@
+#
+# Partition Table
+#
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+# end of Partition Table
+
+#
+# Zigbee
+#
+CONFIG_ZB_ENABLED=y
+#Enable this only for end device
+#CONFIG_ZB_ZED=y
+# end of Zigbee
+
+#
+#IR config
+#
+# 1 ms tick, as on Arduino. Long IR spaces yield whole ticks to FreeRTOS, so
+# a coarser tick means a longer busy-wait tail before each mark.
+CONFIG_FREERTOS_HZ=1000

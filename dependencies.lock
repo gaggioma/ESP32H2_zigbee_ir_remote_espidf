@@ -1,0 +1,54 @@
+dependencies:
+  alarm_timer:
+    dependencies: []
+    source:
+      path: C:\Backup\Develop_freeTime\HomeAssistant\esp32\esp-zigbee-sdk\examples\utils\alarm_timer
+      type: local
+    version: '*'
+  espressif/esp-zigbee-lib:
+    component_hash: a77267ebb510b80f568d96ec8d00082dd7a0937c3dd5b094555071d7ce8f51c5
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.1.0
+  example_common:
+    dependencies: []
+    source:
+      path: C:\Backup\Develop_freeTime\HomeAssistant\esp32\esp-zigbee-sdk\examples\utils\example_common
+      type: local
+    version: '*'
+  idf:
+    source:
+      type: idf
+    version: 5.5.5
+  jorgecis/IRremoteIDF:
+    dependencies:
+    - name: idf
+      version: '>=5.0'
+    source:
+      path: C:\Backup\Develop_freeTime\HomeAssistant\esp32\IRremoteIDF
+      type: local
+    targets:
+    - esp32
+    - esp32s2
+    - esp32s3
+    - esp32c2
+    - esp32c3
+    - esp32c5
+    - esp32c6
+    - esp32h2
+    - esp32p4
+    version: 1.0.2
+direct_dependencies:
+- alarm_timer
+- espressif/esp-zigbee-lib
+- example_common
+- idf
+- jorgecis/IRremoteIDF
+manifest_hash: 429a480aae4e31f73ef2fe91bb0ec0cec9430fe09218439e2070b3340a3cd5cd
+target: esp32h2
+version: 2.0.0

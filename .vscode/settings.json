@@ -1,0 +1,19 @@
+{
+    "idf.currentSetup": "C:\\esp\\v5.5.5\\esp-idf",
+    "idf.customExtraVars": {
+        "IDF_ZIGBEE_SDK": "C:\\Backup\\Develop_freeTime\\HomeAssistant\\esp32\\esp-zigbee-sdk",
+        "IDF_IRREMOTE_SDK": "C:\\Backup\\Develop_freeTime\\HomeAssistant\\esp32\\IRremoteIDF",
+        "IDF_TARGET": "esp32h2"
+    },
+    "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=c:\\Backup\\Develop_freeTime\\HomeAssistant\\esp32\\esp-zigbee-sdk\\esp-ir-remote\\build"
+    ],
+    "idf.openOcdConfigs": [
+        "board/esp32h2-builtin.cfg"
+    ],
+    "idf.port": "COM11",
+    "idf.flashType": "UART",
+}
