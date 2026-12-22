@@ -1,6 +1,6 @@
 # ESP32H2 ir remote for Samsung TV 📺📱 
 
-In this project i realize a Zigbee ir remote for my Samsung TV to inseri in Home Assitant ecosystem.
+In this project i realize a Zigbee ir remote for my Samsung TV to insert into Home Assitant ecosystem.
 
 ## Schema
 <picture>
